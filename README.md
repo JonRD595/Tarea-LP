@@ -27,7 +27,8 @@ Repositorio de proyectos y asignaciones de la materia **Lenguajes de Programaci√
 ```bash
 git clone [https://github.com/JonRD595/Tarea-LP.git](https://github.com/JonRD595/Tarea-LP.git)
 cd Tarea-LP
-git checkout tarea-task-tracker```
+git checkout tarea-task-tracker
+```
 
 ### 2. Ejecutar el programa. 
 
